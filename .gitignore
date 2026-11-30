@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Env & editors
+.env
+.idea/
+.vscode/
+
+# Audio / models
+*.mp3
+*.wav
+.cache/
+
+# Personal
+CLAUDE.md
+GUIDE.md
+PROGRESS.md
+*.pdf
+
+# Local
+uploads/
+!samples/*.mp3
