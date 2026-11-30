@@ -1,3 +1,5 @@
 faster-whisper==1.2.1
 # av 19 removed the `metadata_errors` argument that faster-whisper 1.2.1 still passes
 av==18.1.1
+openai==3.60.0
+python-dotenv==1.2.4
